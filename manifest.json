@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "CSS Selector Highlighter",
+  "version": "1.0",
+  "description": "Highlight elements that match a CSS selector.",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Highlight selector"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
